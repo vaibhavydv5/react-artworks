@@ -1,0 +1,119 @@
+.table-wrapper {
+    background-color: #fdfdfd;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    margin: 2rem auto;
+    max-width: 1200px;
+  }
+  
+  .controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  input[type="number"] {
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 120px;
+  }
+  
+  .selected-list {
+    margin-top: 2rem;
+    padding: 1rem;
+    background: #f4f6f8;
+    border-radius: 8px;
+  }
+  
+  .selected-list ul {
+    padding-left: 1.5rem;
+  }
+  
+  .card {
+    background-color: #f9fafb; /* soft light gray */
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin: 2rem auto;
+    max-width: 95%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+  }
+  
+  h4 {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+  
+  input[type="number"] {
+    padding: 0.4rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    background-color: #ffffff;
+    font-size: 0.95rem;
+  }
+  
+  button.p-button {
+    background-color: #4f46e5; /* indigo */
+    border: none;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    font-size: 0.95rem;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  button.p-button:hover {
+    background-color: #4338ca;
+  }
+  
+  ul {
+    list-style-type: disc;
+    padding-left: 1.25rem;
+  }
+  
+  ul li {
+    margin-bottom: 0.25rem;
+    font-size: 0.95rem;
+  }
+  
+  /* DataTable Enhancements */
+  .p-datatable {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.75rem;
+    overflow: hidden;
+  }
+  
+  .p-datatable-header,
+  .p-datatable-thead > tr > th {
+    background-color: #f3f4f6;
+    color: #374151;
+    font-weight: 600;
+  }
+  
+  .p-datatable-tbody > tr:hover {
+    background-color: #eef2ff;
+  }
+  
+  .p-checkbox-box {
+    border-color: #9ca3af;
+  }
+  
+  .p-checkbox-box.p-highlight {
+    background-color: #6366f1;
+    border-color: #6366f1;
+  }
+  
+  .p-paginator {
+    background-color: #f3f4f6;
+    padding: 0.5rem;
+    border-top: 1px solid #e5e7eb;
+    border-bottom-left-radius: 0.75rem;
+    border-bottom-right-radius: 0.75rem;
+  }
+  

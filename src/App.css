@@ -1,0 +1,14 @@
+.table-wrapper {
+  margin: 20px;
+}
+
+.selection-panel {
+  margin-top: 2rem;
+  padding: 1rem;
+  border-top: 1px solid #ccc;
+}
+
+.selection-panel ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
